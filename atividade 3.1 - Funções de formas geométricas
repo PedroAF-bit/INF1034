@@ -1,0 +1,215 @@
+from turtle import *
+from random import randint
+t= Turtle()
+t.speed(0)
+t.lt(180)
+t.fd(350)
+t.home()
+t.fd(350)
+t.home()
+t.rt(90)
+t.fd(350)
+t.home()
+t.lt(90)
+t.fd(350)
+t.pu()
+t.home()
+
+def desenhar_triangulo(x , y , tamanho , color):
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+    t.fillcolor(color)
+    t.begin_fill()
+    for _ in range(1):
+        t.fd(tamanho)
+        t.lt(120)
+        t.fd(tamanho)
+        t.lt(120)
+        t.fd(tamanho)
+    t.end_fill()
+    t.pu()
+    t.home()
+
+color = textinput("Escolha a cor do triangulo" , "Digite a cor do triangulo:")
+x = randint(100 , 300)
+y = randint(100 , 300)
+
+desenhar_triangulo (x , y , 50 , color)
+
+def desenhar_quadrado(x , y , tamanho , color):
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+    t.fillcolor(color)
+    t.begin_fill()
+    for _ in range(3):
+        t.fd(tamanho)
+        t.lt(90)
+    t.end_fill()
+    t.pu()
+    t.home()
+
+color = textinput("Escolha a cor do quadrado" , "Digite a cor do quadrado:")
+x = randint(-300 ,-100)
+y = randint(100 , 300)
+
+desenhar_quadrado(x , y , 50 , color)
+
+def desenhar_circulo(x , y , tamanho , color):
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+    t.fillcolor(color)
+    t.begin_fill()
+    for _ in range(1):
+        t.circle(tamanho)
+    t.end_fill()
+    t.pu()
+    t.home()
+
+color = textinput("Escolha a cor do circulo" , "Digite a cor do circulo:")
+x = randint(100 , 300)
+y = randint(-300 , -100)    
+
+desenhar_circulo (x , y , 50 , color)
+
+def desenhar_pentágono(x , y , tamanho , color): 
+    t.pu()
+    t.goto(x,y)
+    t.pd()
+    t.fillcolor(color)
+    t.begin_fill()
+    for _ in range(5):
+        t.fd(tamanho)
+        t.lt(72)
+    t.end_fill()
+    t.pu()
+    t.home()    
+
+color = textinput("Escolha a cor do pentágono" , "Digite a cor do pentágono:")
+x = randint(-300 , -100)
+y = randint(-300 , -100)
+
+desenhar_pentágono(x , y , 50 , color)
+
+
+    
+
+
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mainloop()
