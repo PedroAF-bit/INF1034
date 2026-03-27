@@ -15,87 +15,206 @@ t.fd(350)
 t.pu()
 t.home()
 
-def desenhar_triangulo(x , y , tamanho , color):
+def desenhar_poligono(x , y , lados , tamanho , color):
     t.pu()
     t.goto(x,y)
     t.pd()
     t.fillcolor(color)
     t.begin_fill()
-    for _ in range(1):
+    for _ in range(lados):
         t.fd(tamanho)
-        t.lt(120)
-        t.fd(tamanho)
-        t.lt(120)
-        t.fd(tamanho)
+        t.lt(360/lados)
     t.end_fill()
     t.pu()
     t.home()
 
-color = textinput("Escolha a cor do triangulo" , "Digite a cor do triangulo:")
+lados = int(textinput("Escolha quantos lados terá o poligono" , "Digite quantos lados terá o poligono:"))
+color = textinput("Escolha a cor do poligono" , "Digite a cor do poligono:")
 x = randint(100 , 300)
 y = randint(100 , 300)
 
-desenhar_triangulo (x , y , 50 , color)
+desenhar_poligono (x , y , lados , 50 , color)
 
-def desenhar_quadrado(x , y , tamanho , color):
+def desenhar_poligono(x , y , lados , tamanho , color):
     t.pu()
     t.goto(x,y)
     t.pd()
     t.fillcolor(color)
     t.begin_fill()
-    for _ in range(3):
+    for _ in range(lados):
         t.fd(tamanho)
-        t.lt(90)
+        t.lt(360/lados)
     t.end_fill()
     t.pu()
     t.home()
 
-color = textinput("Escolha a cor do quadrado" , "Digite a cor do quadrado:")
+lados = int(textinput("Escolha quantos lados terá o poligono" , "Digite quantos lados terá o poligono:"))
+color = textinput("Escolha a cor do poligono" , "Digite a cor do poligono:")
 x = randint(-300 ,-100)
 y = randint(100 , 300)
 
-desenhar_quadrado(x , y , 50 , color)
+desenhar_poligono (x , y , lados , 50 , color)
 
-def desenhar_circulo(x , y , tamanho , color):
+def desenhar_poligono(x , y , lados , tamanho , color):
     t.pu()
     t.goto(x,y)
     t.pd()
     t.fillcolor(color)
     t.begin_fill()
-    for _ in range(1):
-        t.circle(tamanho)
+    for _ in range(lados):
+        t.fd(tamanho)
+        t.lt(360/lados)
     t.end_fill()
     t.pu()
     t.home()
 
-color = textinput("Escolha a cor do circulo" , "Digite a cor do circulo:")
+lados = int(textinput("Escolha quantos lados terá o poligono" , "Digite quantos lados terá o poligono:"))
+color = textinput("Escolha a cor do poligono" , "Digite a cor do poligono:")
 x = randint(100 , 300)
-y = randint(-300 , -100)    
+y = randint(-300 , -100)
 
-desenhar_circulo (x , y , 50 , color)
+desenhar_poligono (x , y , lados , 50 , color)
 
-def desenhar_pentágono(x , y , tamanho , color): 
+def desenhar_poligono(x , y , lados , tamanho , color):
     t.pu()
     t.goto(x,y)
     t.pd()
     t.fillcolor(color)
     t.begin_fill()
-    for _ in range(5):
+    for _ in range(lados):
         t.fd(tamanho)
-        t.lt(72)
+        t.lt(360/lados)
     t.end_fill()
     t.pu()
-    t.home()    
+    t.home()
 
-color = textinput("Escolha a cor do pentágono" , "Digite a cor do pentágono:")
+lados = int(textinput("Escolha quantos lados terá o poligono" , "Digite quantos lados terá o poligono:"))
+color = textinput("Escolha a cor do poligono" , "Digite a cor do poligono:")
 x = randint(-300 , -100)
 y = randint(-300 , -100)
 
-desenhar_pentágono(x , y , 50 , color)
+desenhar_poligono(x , y , lados , 50 , color)
 
 
     
 
+
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mainloop()
 
 
      
