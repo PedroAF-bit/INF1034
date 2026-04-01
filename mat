@@ -1,0 +1,154 @@
+from turtle import *
+import time 
+
+t = Turtle()
+t.speed(0)
+
+def plano_cart(tamanho):
+    t.pu()
+    t.goto(-tamanho, 0)
+    t.pd()
+    t.goto(tamanho, 0)
+    t.stamp()
+
+    t.pu()
+    t.goto(0 , -tamanho)
+    t.pd()
+    t.goto(0 , tamanho)
+    t.lt(90)
+    t.stamp()
+    
+    
+
+def raiz_quad(x):
+    return(x)**0.5
+
+def um_sobre(x):
+    return 1/x
+
+plano_cart (350)
+
+
+t.color("red")
+t.pu()
+t.goto(0, -100)
+t.pd()
+t.goto(raiz_quad(100), 100)
+time.sleep(1)
+t.clear()
+t.home()
+
+t.color("black")
+plano_cart(350)
+
+t.color("red")
+t.pu()
+t.goto(0, -100)
+t.pd()
+t.goto(um_sobre(1/100), 100)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mainloop()
