@@ -1,0 +1,500 @@
+from turtle import*
+from time import sleep
+
+t = Turtle()
+t.speed(4)
+
+def retangulo(x, y, largura, altura, cor):
+    t.penup()
+    t.goto(x, y)
+    t.pendown()
+    
+    t.fillcolor(cor)
+    t.begin_fill()
+    
+    for _ in range(2):
+        t.forward(largura)
+        t.right(90)
+        t.forward(altura)
+        t.right(90)
+    
+    t.end_fill()
+
+def losango(x, y, tamanho, cor):
+    t.penup()
+    t.goto(x, y)
+    t.pendown()
+    
+    t.fillcolor(cor)
+    t.begin_fill()
+    
+    for _ in range(2):
+        t.forward(tamanho)
+        t.left(120)
+        t.forward(tamanho)
+        t.left(60)
+    
+    t.end_fill()
+
+def circulo(x, y, raio, cor):
+    t.penup()
+    t.goto(x, y - raio) 
+    t.pendown()
+    
+    t.pencolor(cor)
+    t.fillcolor(cor)
+    t.begin_fill()
+    
+    t.circle(raio)
+    
+    t.end_fill()
+    t.pencolor("black")
+
+def estrela1(x, y, tamanho, cor, angulo=0):
+    t.penup()
+    t.goto(x, y)
+    t.setheading(angulo)
+    t.pendown()
+    
+    t.fillcolor(cor)
+    t.begin_fill()
+    
+    for _ in range(5):
+        t.forward(tamanho)
+        t.right(144)
+        t.forward(tamanho)
+        t.left(72)
+
+    t.end_fill()
+
+def estrela2(x ,y, tamanho, cor, espessura, angulo=0):
+    t.penup()
+    t.goto(x ,y)
+    t.setheading(angulo)
+    t.pendown()
+    t.pencolor(cor)
+    t.pensize(espessura)   
+
+    for _ in range (5):
+        t.forward(tamanho)
+        t.right(144)
+
+    t.pencolor("black")
+    t.pensize(1)    
+
+
+def bandeira_brasil():
+    
+    retangulo(-200, 100, 400, 200, "green")
+    t.penup()
+    t.goto(0, -80)
+    t.left(30)
+    t.pendown()
+    losango(0 , -80, 170, "yellow")
+    t.penup()
+    t.home()
+    t.goto(0, 5)
+    t.pendown()
+    circulo(0, 5, 60, "darkblue")
+
+bandeira_brasil()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_china():
+    
+    retangulo(-200, 100, 400, 250, "red")
+    estrela1(-140, 40, 25, "yellow")
+    estrela1(-80, 80, 10, "yellow", -20)
+    estrela1(-50, 40, 10, "yellow", 10)
+    estrela1(-50, 0, 10, "yellow", 30)
+    estrela1(-80, -30, 10, "yellow", 50)
+
+bandeira_china()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_camaroes():
+    largura = 450
+    altura = 300
+    faixa = largura / 3
+
+    
+    retangulo(-225, 150, faixa, altura, "green")
+    retangulo(-225 + faixa, 150, faixa, altura, "red")
+    retangulo(-225 + 2*faixa, 150, faixa, altura, "yellow")
+    estrela1(10, 20, 30, "yellow", 0)
+
+bandeira_camaroes()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_turquia ():
+    retangulo(-250, 150, 500, 300, "red")
+    circulo(-80, 0, 80, "white")
+    circulo(-55, 0, 65, "red")
+    estrela1(30 , 20, 25, "white" , 10)
+    
+bandeira_turquia()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_marrocos():
+    retangulo(-250, 150, 500, 300, "red")
+    estrela2(-30, 10, 60, "green", 5, 0)
+
+bandeira_marrocos()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_chile():
+    
+    retangulo(-200, 0, 400, 150, "red")
+    retangulo(-100, 100, 300, 100, "white")
+    retangulo(-200, 100, 100, 100, "blue")
+    estrela1(-145, 65, 25, "white")
+
+bandeira_chile()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_japao():
+
+    retangulo(-200, 125, 400, 250, "white")
+    circulo(0, 0, 60, "red")
+
+bandeira_japao()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_italia():
+    largura = 450
+    altura = 300
+    faixa = largura / 3
+
+    retangulo(-225, 150, faixa, altura, "green")
+    retangulo(-225 + faixa, 150, faixa, altura, "white")
+    retangulo(-225 + 2*faixa, 150, faixa, altura, "red")
+
+bandeira_italia()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_frança():
+    largura = 450
+    altura = 300
+    faixa = largura / 3
+
+    retangulo(-225, 150, faixa, altura, "darkblue")
+    retangulo(-225 + faixa, 150, faixa, altura, "white")
+    retangulo(-225 + 2*faixa, 150, faixa, altura, "red")
+
+bandeira_frança()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_russia():
+    largura = 450
+    altura = 300
+    faixa = altura / 3
+
+    retangulo(-225, 150, largura, faixa, "white")
+    retangulo(-225, 150 - faixa, largura, faixa, "blue")
+    retangulo(-225, 150 - 2*faixa, largura, faixa, "red")
+
+bandeira_russia()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_alemanha():
+    largura = 450
+    altura = 300
+    faixa = altura / 3
+
+    retangulo(-225, 150, largura, faixa, "black")
+    retangulo(-225, 150 - faixa, largura, faixa, "red")
+    retangulo(-225, 150 - 2*faixa, largura, faixa, "yellow")
+
+bandeira_alemanha()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_gana():
+    largura = 450
+    altura = 300
+    faixa = altura / 3
+
+    retangulo(-225, 150, largura, faixa, "red")
+    retangulo(-225, 150 - faixa, largura, faixa, "yellow")
+    retangulo(-225, 150 - 2*faixa, largura, faixa, "darkgreen")
+    estrela1(5, 10, 35, "black", 0)
+
+bandeira_gana()  
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_indonesia():
+    largura = 400
+    altura = 300
+    metade = altura / 2
+
+    retangulo(-200, 150, largura, metade, "red")
+    retangulo(-200, 150 - metade, largura, metade, "white")
+
+bandeira_indonesia()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_polonia():
+    largura = 400
+    altura = 300
+    metade = altura / 2
+
+    retangulo(-200, 150, largura, metade, "white")
+    retangulo(-200, 150 - metade, largura, metade, "red")
+
+bandeira_polonia()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+def bandeira_ucrania():
+    largura = 400
+    altura = 300
+    metade = altura / 2
+
+    retangulo(-200, 150, largura, metade, "darkblue")
+    retangulo(-200, 150 - metade, largura, metade, "yellow")
+
+bandeira_ucrania()
+
+sleep(2)
+t.clear()
+t.pu()
+t.home()
+t.pd()
+
+escolha=textinput("Escolha a bandeira","Opções: Brasil, Chile, China, Turquia, Camarões ou Gana")
+
+if escolha=="Brasil":
+    bandeira_brasil()
+elif escolha=="Chile":
+    bandeira_chile()
+elif escolha=="China":
+    bandeira_china()
+elif escolha=="Turquia":   
+    bandeira_turquia()
+elif escolha=="Camarões":
+    bandeira_camaroes()
+elif escolha=="Gana":
+    bandeira_gana()   
+else:
+    print("Bandeira não encontrada")              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+mainloop()
